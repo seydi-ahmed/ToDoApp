@@ -1,0 +1,74 @@
+# =========================
+# Java / Spring Boot
+# =========================
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# Spring Boot specific
+target/
+
+# IntelliJ IDEA / Eclipse / NetBeans
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+out/
+bin/
+nbproject/
+.nb-gradle/
+
+# =========================
+# Angular / Node
+# =========================
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+tmp/
+temp/
+
+# Angular cache
+.angular/
+.angular/cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files (keep them local)
+src/environments/environment.local.ts
+src/environments/environment.dev.ts
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
